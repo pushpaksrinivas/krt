@@ -2,7 +2,7 @@ import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
 import { setCredentials, logoutUser } from './authSlice';
 
 const baseQuery = fetchBaseQuery({
-  baseUrl: process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5005/api/v1' ||  'https://daykart.onrender.com',
+  baseUrl: process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5005/api/v1',
   prepareHeaders: (headers, { getState }) => {
     const token = getState().auth.token;
     if (token) {
